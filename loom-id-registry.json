@@ -2,33 +2,33 @@
   "elements": {
     "Organization": {
       "Brianna Laugher, Bruno Oliveira, Floris Bruynooghe, Freya Bruhin, Holger Krekel, Others (See AUTHORS), Ronny Pfannschmidt": {
-        "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-6b8f6446-597a-5e84-be9a-f96abfa693bb#Organization-2"
+        "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-983f1786-2081-5758-8088-d4f0bc4e901b#Organization-2"
       },
       "Travis E. Oliphant et al.": {
-        "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-6b8f6446-597a-5e84-be9a-f96abfa693bb#Organization-1"
+        "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-983f1786-2081-5758-8088-d4f0bc4e901b#Organization-1"
       }
     },
     "Person": {
       "Arthit Suriyawongkul": {
-        "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-6b8f6446-597a-5e84-be9a-f96abfa693bb#Person-1"
+        "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-983f1786-2081-5758-8088-d4f0bc4e901b#Person-1"
       },
       "Jukka Lehtosalo": {
-        "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-6b8f6446-597a-5e84-be9a-f96abfa693bb#Person-5"
+        "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-983f1786-2081-5758-8088-d4f0bc4e901b#Person-5"
       },
       "Nurzhan Muratkhan": {
-        "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-6b8f6446-597a-5e84-be9a-f96abfa693bb#Person-2"
+        "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-983f1786-2081-5758-8088-d4f0bc4e901b#Person-2"
       },
       "Onur Celebi": {
-        "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-6b8f6446-597a-5e84-be9a-f96abfa693bb#Person-3"
+        "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-983f1786-2081-5758-8088-d4f0bc4e901b#Person-3"
       },
       "Python Code Quality Authority": {
-        "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-6b8f6446-597a-5e84-be9a-f96abfa693bb#Person-6"
+        "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-983f1786-2081-5758-8088-d4f0bc4e901b#Person-6"
       },
       "WISESIGHT Product Development": {
-        "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-6b8f6446-597a-5e84-be9a-f96abfa693bb#Person-4"
+        "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-983f1786-2081-5758-8088-d4f0bc4e901b#Person-4"
       },
       "scikit-learn developers": {
-        "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-6b8f6446-597a-5e84-be9a-f96abfa693bb#Person-7"
+        "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-983f1786-2081-5758-8088-d4f0bc4e901b#Person-7"
       }
     },
     "SoftwareAgent": {
@@ -38,7 +38,7 @@
     },
     "Tool": {
       "Pitloom": {
-        "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-6b8f6446-597a-5e84-be9a-f96abfa693bb#Tool-1"
+        "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-983f1786-2081-5758-8088-d4f0bc4e901b#Tool-1"
       }
     },
     "ai_AIPackage": {
@@ -49,27 +49,27 @@
     },
     "simplelicensing_LicenseExpression": {
       "0BSD AND BSD-3-Clause AND CC0-1.0 AND MIT AND Zlib": {
-        "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-6b8f6446-597a-5e84-be9a-f96abfa693bb#License-5"
+        "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-983f1786-2081-5758-8088-d4f0bc4e901b#License-5"
       },
       "Apache-2.0": {
-        "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-6b8f6446-597a-5e84-be9a-f96abfa693bb#License-6"
+        "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-983f1786-2081-5758-8088-d4f0bc4e901b#License-6"
       },
       "BSD-3-Clause": {
-        "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-6b8f6446-597a-5e84-be9a-f96abfa693bb#License-8"
+        "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-983f1786-2081-5758-8088-d4f0bc4e901b#License-8"
       },
       "CC0-1.0": {
-        "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-6b8f6446-597a-5e84-be9a-f96abfa693bb#License-1"
+        "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-983f1786-2081-5758-8088-d4f0bc4e901b#License-1"
       },
       "GPL-2.0-or-later": {
-        "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-6b8f6446-597a-5e84-be9a-f96abfa693bb#License-7"
+        "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-983f1786-2081-5758-8088-d4f0bc4e901b#License-7"
       },
       "MIT": {
-        "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-6b8f6446-597a-5e84-be9a-f96abfa693bb#License-2"
+        "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-983f1786-2081-5758-8088-d4f0bc4e901b#License-2"
       }
     },
     "simplelicensing_SimpleLicensingText": {
       "Apache Software License": {
-        "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-6b8f6446-597a-5e84-be9a-f96abfa693bb#License-3"
+        "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-983f1786-2081-5758-8088-d4f0bc4e901b#License-3"
       }
     },
     "software_File": {
@@ -137,8 +137,8 @@
         "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-6b8f6446-597a-5e84-be9a-f96abfa693bb#File-1"
       },
       "src/sentimentdemo/__about__.py": {
-        "sha256": "d644f993dc22b175d4d29d509b0d5eb2cd7298317ade4b255d8942b9e67f3cb9",
-        "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-bf817022-7064-47dc-860b-c5c93cd05084#File-11"
+        "sha256": "c3bb08ba9d99f7f87aee1a514cf559d30a68484634e3ccae5889388076622a57",
+        "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-983f1786-2081-5758-8088-d4f0bc4e901b#File-1"
       },
       "src/sentimentdemo/__init__.py": {
         "sha256": "8d3c2174cc102c28d3757eb54dbe8a9c526de9837a26e9ebd5558185eecdaacf",
@@ -172,6 +172,9 @@
       "mypy": {
         "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-6b8f6446-597a-5e84-be9a-f96abfa693bb#Package-7"
       },
+      "mypy@2.4.1": {
+        "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-983f1786-2081-5758-8088-d4f0bc4e901b#Package-2"
+      },
       "newmm-tokenizer@0.2.2": {
         "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-6b8f6446-597a-5e84-be9a-f96abfa693bb#Package-3"
       },
@@ -184,14 +187,23 @@
       "pylint": {
         "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-6b8f6446-597a-5e84-be9a-f96abfa693bb#Package-8"
       },
+      "pylint@4.1.4": {
+        "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-983f1786-2081-5758-8088-d4f0bc4e901b#Package-3"
+      },
       "pytest": {
         "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-6b8f6446-597a-5e84-be9a-f96abfa693bb#Package-9"
+      },
+      "pytest@9.2": {
+        "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-983f1786-2081-5758-8088-d4f0bc4e901b#Package-4"
       },
       "scikit-learn@1.9.1": {
         "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-6b8f6446-597a-5e84-be9a-f96abfa693bb#Package-10"
       },
       "sentimentdemo@0.3.5": {
         "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-6b8f6446-597a-5e84-be9a-f96abfa693bb#Package-1"
+      },
+      "sentimentdemo@0.3.6": {
+        "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-983f1786-2081-5758-8088-d4f0bc4e901b#Package-1"
       },
       "th-simple-preprocessor@0.10.1": {
         "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-6b8f6446-597a-5e84-be9a-f96abfa693bb#Package-6"
