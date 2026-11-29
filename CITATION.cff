@@ -34,5 +34,5 @@ identifiers:
     type: doi
     value: "10.5281/zenodo.14055333"
 license: CC0-1.0
-version: "0.3.4"
-date-released: "2026-08-18"
+version: "0.3.6"
+date-released: "2026-11-30"
