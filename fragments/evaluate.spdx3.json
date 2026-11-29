@@ -3,13 +3,13 @@
   "@graph": [
     {
       "@id": "_:CreationInfo0",
-      "comment": "Generated via Pitloom loom SDK v0.22.0 (script/notebook capture)",
-      "created": "2026-10-31T00:58:05Z",
+      "comment": "Generated via Pitloom loom SDK v0.25.1 (script/notebook capture)",
+      "created": "2026-11-29T17:39:24Z",
       "createdBy": [
-        "https://spdx.org/spdxdocs/pitloom-sdk-f14dc809-b75e-47dc-a4dc-05c1876407ca#SoftwareAgent-1"
+        "https://spdx.org/spdxdocs/pitloom-sdk-10e48383-aacd-4178-bd8e-a01874ad7c79#SoftwareAgent-1"
       ],
       "createdUsing": [
-        "https://spdx.org/spdxdocs/pitloom-sdk-f14dc809-b75e-47dc-a4dc-05c1876407ca#Tool-1"
+        "https://spdx.org/spdxdocs/pitloom-sdk-10e48383-aacd-4178-bd8e-a01874ad7c79#Tool-1"
       ],
       "specVersion": "3.0.1",
       "type": "CreationInfo"
@@ -18,9 +18,9 @@
       "annotationType": "other",
       "contentType": "application/json",
       "creationInfo": "_:CreationInfo0",
-      "spdxId": "https://spdx.org/spdxdocs/data%2Ftest.txt-f14dc809-b75e-47dc-a4dc-05c1876407ca#Annotation-2",
+      "spdxId": "https://spdx.org/spdxdocs/data%2Ftest.txt-10e48383-aacd-4178-bd8e-a01874ad7c79#Annotation-2",
       "statement": "{\"fields\":{\"package\":{\"method\":\"inspect_caller (tool: pitloom.loom, function: main)\",\"source\":\"src/sentimentdemo/evaluate.py\"}},\"kind\":\"fields\",\"schema\":\"https://pitloom.dev/provenance/fields/1\"}",
-      "subject": "https://spdx.org/spdxdocs/data%2Ftest.txt-f14dc809-b75e-47dc-a4dc-05c1876407ca#DatasetPackage-1",
+      "subject": "https://spdx.org/spdxdocs/data%2Ftest.txt-10e48383-aacd-4178-bd8e-a01874ad7c79#DatasetPackage-1",
       "type": "Annotation"
     },
     {
@@ -31,7 +31,7 @@
         "text"
       ],
       "name": "data/test.txt",
-      "spdxId": "https://spdx.org/spdxdocs/data%2Ftest.txt-f14dc809-b75e-47dc-a4dc-05c1876407ca#DatasetPackage-1",
+      "spdxId": "https://spdx.org/spdxdocs/data%2Ftest.txt-10e48383-aacd-4178-bd8e-a01874ad7c79#DatasetPackage-1",
       "type": "dataset_DatasetPackage",
       "verifiedUsing": [
         {
@@ -48,9 +48,82 @@
     },
     {
       "creationInfo": "_:CreationInfo0",
+      "from": "https://spdx.org/spdxdocs/data%2Ftest.txt-10e48383-aacd-4178-bd8e-a01874ad7c79#DatasetPackage-1",
+      "relationshipType": "contains",
+      "spdxId": "https://spdx.org/spdxdocs/loom-10e48383-aacd-4178-bd8e-a01874ad7c79#Relationship-1",
+      "to": [
+        "https://spdx.org/spdxdocs/sentimentdemo-bf817022-7064-47dc-860b-c5c93cd05084#File-8"
+      ],
+      "type": "Relationship"
+    },
+    {
+      "creationInfo": "_:CreationInfo0",
+      "from": "https://spdx.org/spdxdocs/sentimentdemo-bf817022-7064-47dc-860b-c5c93cd05084#AIPackage-3",
+      "relationshipType": "testedOn",
+      "spdxId": "https://spdx.org/spdxdocs/loom-10e48383-aacd-4178-bd8e-a01874ad7c79#Relationship-2",
+      "to": [
+        "https://spdx.org/spdxdocs/data%2Ftest.txt-10e48383-aacd-4178-bd8e-a01874ad7c79#DatasetPackage-1"
+      ],
+      "type": "Relationship"
+    },
+    {
+      "creationInfo": "_:CreationInfo0",
+      "from": "https://spdx.org/spdxdocs/src%2Fsentimentdemo%2Fevaluate.py-10e48383-aacd-4178-bd8e-a01874ad7c79#File-1",
+      "relationshipType": "hasDataFile",
+      "scope": "runtime",
+      "spdxId": "https://spdx.org/spdxdocs/loom-10e48383-aacd-4178-bd8e-a01874ad7c79#Relationship-3",
+      "to": [
+        "https://spdx.org/spdxdocs/sentimentdemo-bf817022-7064-47dc-860b-c5c93cd05084#AIPackage-3"
+      ],
+      "type": "LifecycleScopedRelationship"
+    },
+    {
+      "creationInfo": "_:CreationInfo0",
+      "name": "Pitloom",
+      "spdxId": "https://spdx.org/spdxdocs/pitloom-sdk-10e48383-aacd-4178-bd8e-a01874ad7c79#SoftwareAgent-1",
+      "type": "SoftwareAgent"
+    },
+    {
+      "creationInfo": "_:CreationInfo0",
+      "externalIdentifier": [
+        {
+          "externalIdentifierType": "packageUrl",
+          "identifier": "pkg:pypi/pitloom@0.25.1",
+          "type": "ExternalIdentifier"
+        }
+      ],
+      "name": "Pitloom",
+      "spdxId": "https://spdx.org/spdxdocs/pitloom-sdk-10e48383-aacd-4178-bd8e-a01874ad7c79#Tool-1",
+      "summary": "Pitloom 0.25.1",
+      "type": "Tool"
+    },
+    {
+      "ai_typeOfModel": [
+        "supervised"
+      ],
+      "comment": "Metadata provenance: package: Source: src/sentimentdemo/evaluate.py | Method: inspect_caller (tool: pitloom.loom, function: main)",
+      "creationInfo": "_:CreationInfo0",
+      "name": "src/sentimentdemo/model.bin",
+      "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-bf817022-7064-47dc-860b-c5c93cd05084#AIPackage-3",
+      "type": "ai_AIPackage",
+      "verifiedUsing": [
+        {
+          "algorithm": "sha256",
+          "hashValue": "abb6f1909b49a712d5eb820c2ea9d98d423ef0cf3254c4459e8d5c7f02b0c9a1",
+          "type": "Hash"
+        },
+        {
+          "algorithm": "sha512",
+          "hashValue": "8beefedd002b129811f4b4919efa67c6688daeb1fe5bcc4945648c1db5a2260dcd827598d8f0e7a466389108432c5cef663e93f9b9e92a39eb73ac7b4e430505",
+          "type": "Hash"
+        }
+      ]
+    },
+    {
+      "creationInfo": "_:CreationInfo0",
       "name": "data/test.txt",
       "software_fileKind": "file",
-      "spdxId": "https://spdx.org/spdxdocs/data%2Ftest.txt-f14dc809-b75e-47dc-a4dc-05c1876407ca#File-1",
+      "spdxId": "https://spdx.org/spdxdocs/sentimentdemo-bf817022-7064-47dc-860b-c5c93cd05084#File-8",
       "type": "software_File",
       "verifiedUsing": [
         {
@@ -67,91 +140,30 @@
     },
     {
       "creationInfo": "_:CreationInfo0",
-      "from": "https://spdx.org/spdxdocs/data%2Ftest.txt-f14dc809-b75e-47dc-a4dc-05c1876407ca#DatasetPackage-1",
-      "relationshipType": "contains",
-      "spdxId": "https://spdx.org/spdxdocs/loom-f14dc809-b75e-47dc-a4dc-05c1876407ca#Relationship-1",
-      "to": [
-        "https://spdx.org/spdxdocs/data%2Ftest.txt-f14dc809-b75e-47dc-a4dc-05c1876407ca#File-1"
-      ],
-      "type": "Relationship"
-    },
-    {
-      "creationInfo": "_:CreationInfo0",
-      "from": "https://spdx.org/spdxdocs/src%2Fsentimentdemo%2Fmodel.bin-f14dc809-b75e-47dc-a4dc-05c1876407ca#AIPackage-1",
-      "relationshipType": "testedOn",
-      "spdxId": "https://spdx.org/spdxdocs/loom-f14dc809-b75e-47dc-a4dc-05c1876407ca#Relationship-2",
-      "to": [
-        "https://spdx.org/spdxdocs/data%2Ftest.txt-f14dc809-b75e-47dc-a4dc-05c1876407ca#DatasetPackage-1"
-      ],
-      "type": "Relationship"
-    },
-    {
-      "creationInfo": "_:CreationInfo0",
-      "from": "https://spdx.org/spdxdocs/src%2Fsentimentdemo%2Fevaluate.py-f14dc809-b75e-47dc-a4dc-05c1876407ca#File-2",
-      "relationshipType": "hasDataFile",
-      "scope": "runtime",
-      "spdxId": "https://spdx.org/spdxdocs/loom-f14dc809-b75e-47dc-a4dc-05c1876407ca#Relationship-3",
-      "to": [
-        "https://spdx.org/spdxdocs/src%2Fsentimentdemo%2Fmodel.bin-f14dc809-b75e-47dc-a4dc-05c1876407ca#AIPackage-1"
-      ],
-      "type": "LifecycleScopedRelationship"
-    },
-    {
-      "creationInfo": "_:CreationInfo0",
-      "name": "Pitloom",
-      "spdxId": "https://spdx.org/spdxdocs/pitloom-sdk-f14dc809-b75e-47dc-a4dc-05c1876407ca#SoftwareAgent-1",
-      "type": "SoftwareAgent"
-    },
-    {
-      "creationInfo": "_:CreationInfo0",
-      "externalIdentifier": [
-        {
-          "externalIdentifierType": "packageUrl",
-          "identifier": "pkg:pypi/pitloom@0.22.0",
-          "type": "ExternalIdentifier"
-        }
-      ],
-      "name": "Pitloom",
-      "spdxId": "https://spdx.org/spdxdocs/pitloom-sdk-f14dc809-b75e-47dc-a4dc-05c1876407ca#Tool-1",
-      "summary": "Pitloom 0.22.0",
-      "type": "Tool"
-    },
-    {
-      "creationInfo": "_:CreationInfo0",
       "name": "src/sentimentdemo/evaluate.py",
       "software_fileKind": "file",
-      "spdxId": "https://spdx.org/spdxdocs/src%2Fsentimentdemo%2Fevaluate.py-f14dc809-b75e-47dc-a4dc-05c1876407ca#File-2",
+      "spdxId": "https://spdx.org/spdxdocs/src%2Fsentimentdemo%2Fevaluate.py-10e48383-aacd-4178-bd8e-a01874ad7c79#File-1",
       "type": "software_File",
       "verifiedUsing": [
         {
           "algorithm": "sha256",
-          "hashValue": "c6b2e1b82a16956246930bcabe84a7248496fb50aaa74fcdda85b153b7bf5806",
+          "hashValue": "19e4d86cbebf732db9a3c0c424691ff6e2fc9047fd5e14ba35638d29f5c2de5f",
           "type": "Hash"
         },
         {
           "algorithm": "sha512",
-          "hashValue": "b58a2f2f6ba49bf7b129d630196d546518e8488c54650b236001a185b30283d48b6bb4030005abf5e0a5ac9be3e7ae9257bccaccccbc59627a2f4c90a632fc5c",
+          "hashValue": "9bb316d41b0252922e3df523b31e0e8d2a07f717435d759402117ece4b906d8d60dfd01623376c63db69add0b0297a855147c5c423f5f7418eb4f462f6df8747",
           "type": "Hash"
         }
       ]
     },
     {
-      "ai_typeOfModel": [
-        "supervised"
-      ],
-      "comment": "Metadata provenance: package: Source: src/sentimentdemo/evaluate.py | Method: inspect_caller (tool: pitloom.loom, function: main)",
-      "creationInfo": "_:CreationInfo0",
-      "name": "src/sentimentdemo/model.bin",
-      "spdxId": "https://spdx.org/spdxdocs/src%2Fsentimentdemo%2Fmodel.bin-f14dc809-b75e-47dc-a4dc-05c1876407ca#AIPackage-1",
-      "type": "ai_AIPackage"
-    },
-    {
       "annotationType": "other",
       "contentType": "application/json",
       "creationInfo": "_:CreationInfo0",
-      "spdxId": "https://spdx.org/spdxdocs/src%2Fsentimentdemo%2Fmodel.bin-f14dc809-b75e-47dc-a4dc-05c1876407ca#Annotation-1",
+      "spdxId": "https://spdx.org/spdxdocs/src%2Fsentimentdemo%2Fmodel.bin-10e48383-aacd-4178-bd8e-a01874ad7c79#Annotation-1",
       "statement": "{\"fields\":{\"package\":{\"method\":\"inspect_caller (tool: pitloom.loom, function: main)\",\"source\":\"src/sentimentdemo/evaluate.py\"}},\"kind\":\"fields\",\"schema\":\"https://pitloom.dev/provenance/fields/1\"}",
-      "subject": "https://spdx.org/spdxdocs/src%2Fsentimentdemo%2Fmodel.bin-f14dc809-b75e-47dc-a4dc-05c1876407ca#AIPackage-1",
+      "subject": "https://spdx.org/spdxdocs/sentimentdemo-bf817022-7064-47dc-860b-c5c93cd05084#AIPackage-3",
       "type": "Annotation"
     }
   ]
