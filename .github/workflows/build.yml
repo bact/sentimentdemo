@@ -1,0 +1,83 @@
+# SPDX-FileCopyrightText: 2026-present Arthit Suriyawongkul
+# SPDX-License-Identifier: Apache-2.0
+
+name: Build wheels
+
+# A change to the docs alone starts no run. The order of "paths" matters: a
+# later pattern overrides an earlier one.
+on:
+  push:
+    branches: [main]
+    paths:
+      - "**"
+      - "!techdocs/**"
+  pull_request:
+    branches: [main]
+    paths:
+      - "**"
+      - "!techdocs/**"
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-wheel:
+    name: Build on Python ${{ matrix.python-version }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    env:
+      # The pins of the release, so a pull request builds as a release does.
+      PIP_CONSTRAINT: ${{ github.workspace }}/.github/requirements-release.txt
+    defaults:
+      run:
+        shell: bash
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12", "3.13", "3.14"]
+      fail-fast: true
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 #v7.0.1
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 #v7.1.0
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+          cache-dependency-path: pyproject.toml
+
+      - name: Install build dependencies
+        run: |
+          python -m pip install --upgrade build pip
+          python -m pip install .
+
+      - name: Build sdist and wheel
+        # The pitloom build hook ([tool.hatch.build.hooks.pitloom]) merges
+        # the committed fragments/ into the SBOM and embeds it in the wheel.
+        run: |
+          python -m build
+
+      # The same checks the release runs (pypi-publish.yml), so a missing or
+      # invalid SBOM shows on a pull request, not first at release time.
+      # Once, not per Python: the SBOM does not depend on the interpreter.
+      # 3.14 is the Python the release builds on.
+      - name: Check the SBOM embedded in the wheel
+        if: matrix.python-version == '3.14'
+        # No --require-magika: magika cannot classify the fastText
+        # model.bin, so its content type is rightly an extension guess.
+        run: |
+          set -euo pipefail
+          python -m pip install "pitloom[content-type]" spdx3-validate
+          python scripts/extract_wheel_sbom.py dist "${RUNNER_TEMP}/sbom" \
+            --github-output "${RUNNER_TEMP}/sbom.out"
+          wheel=$(sed -n 's/^wheel-path=//p' "${RUNNER_TEMP}/sbom.out")
+          sbom=$(sed -n 's/^sbom-path=//p' "${RUNNER_TEMP}/sbom.out")
+          name=$(sed -n 's/^sbom-name=//p' "${RUNNER_TEMP}/sbom.out")
+          loom verify-wheel --fail-on-mismatch "${wheel}" --sbom-filename "${name}"
+          python scripts/check_sbom_license.py --license CC0-1.0 \
+            "${wheel}" "${sbom}"
+          loom validate-wheel "${wheel}" --sbom-filename "${name}"
+          spdx3-validate --json "${sbom}"
