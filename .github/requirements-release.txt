@@ -1,0 +1,12 @@
+# SPDX-FileCopyrightText: 2026-present Arthit Suriyawongkul
+# SPDX-License-Identifier: CC0-1.0
+#
+# Tools that write and check the release SBOM. Pinned so a release does not
+# change with the newest Pitloom; pypi-publish.yml passes this file to pip as
+# a constraint (PIP_CONSTRAINT), which reaches the isolated build too. The
+# `>=` floor in pyproject.toml stays, for users who build from the sdist.
+# Pitloom and licenseid are raised together.
+licenseid==0.10.0
+magika==1.0.3
+pitloom==0.25.1
+spdx3-validate==0.0.7
