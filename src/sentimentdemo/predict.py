@@ -37,11 +37,19 @@ def predict(text: str) -> tuple[list[str], list[float]]:
     global _MODEL  # pylint: disable=global-statement
     model_path = os.path.join(os.path.dirname(__file__), "model.bin")
 
-    with loom.run("fragments/predict.spdx3.json", pretty=True) as run:
+    with loom.run(
+        "fragments/predict.spdx3.json",
+        pretty=True,
+        pitloom_config="pyproject.toml",
+    ) as run:
         if _MODEL is None:
             _MODEL = fasttext.load_model(model_path)
 
-        run.use_model("src/sentimentdemo/model.bin", model_type="supervised")
+        run.use_model(
+            "src/sentimentdemo/model.bin",
+            model_type="supervised",
+            path="src/sentimentdemo/model.bin",
+        )
 
         text = th_preprocess(text)
         text = " ".join(remove_stopwords(word_tokenize(text)))

@@ -55,8 +55,12 @@ def main(model_path: str, test_data_path: str) -> None:
     Returns:
         None
     """
-    with loom.run("fragments/evaluate.spdx3.json", pretty=True) as run:
-        run.use_model(model_path, model_type="supervised")
+    with loom.run(
+        "fragments/evaluate.spdx3.json",
+        pretty=True,
+        pitloom_config="pyproject.toml",
+    ) as run:
+        run.use_model(model_path, model_type="supervised", path=model_path)
         run.add_validation_dataset(test_data_path, dataset_type="text")
 
         labels, data = load_data(test_data_path)
